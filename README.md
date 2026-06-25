@@ -15,7 +15,6 @@
 - 🔭 I’m currently a **Senior UI/UX**
 - 🌱 Passionate about **UI/UX Designing**
 - 💻 My tech stack: **Figma, Canva, Framer**
-- 🎯 Goal: **maging bading**
 - ⚡ Fun fact: I may take longer to learn new things, but I never give up!
  
 ---
