@@ -1,5 +1,5 @@
 <!-- Static Name -->
-<h1 align="center">Hi 👋, I'm Perver 12</h1>
+<h1 align="center">Hi 👋, I'm Pervert 12</h1>
  
 <!-- Typing SVG -->
 <p align="center">
@@ -12,10 +12,10 @@
 ---
  
 ### 🚀 About Me
-- 🔭 I’m currently a **Senior Fullstack Developer & AI Engineer**
-- 🌱 Passionate about **Web Development, Tech Stuff, AI Generation & Automation**
-- 💻 My tech stack: **Next.js, React.js, Vue.js, Node.js, Typescript, Express.js, Tailwindcss, Javascript, HTML, CSS, Python**
-- 🎯 Goal: **Work in an IT company, improve skills, and be among the best developers**
+- 🔭 I’m currently a **Senior UI/UX**
+- 🌱 Passionate about **UI/UX Designing**
+- 💻 My tech stack: **Figma, Canva, Framer**
+- 🎯 Goal: **maging bading**
 - ⚡ Fun fact: I may take longer to learn new things, but I never give up!
  
 ---
